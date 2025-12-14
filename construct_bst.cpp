@@ -77,6 +77,16 @@ class BST {
   }
 
 private:
+
+   int getMinValue()
+{
+  BST* currentNode = this;
+  while(currentNode->left!=nullptr)
+    {
+      currentNode = currentNode->left;
+    }
+  return currentNode->value;
+}
    void remove(int val, BST* parentNode)
 {
   BST* currentNode = this;
@@ -105,7 +115,7 @@ private:
         {
           if(currentNode->left != nullptr)
           {
-            currentnode->value = currentNode->left->value;
+            currentNode->value = currentNode->left->value;
             currentNode->right = currentNode->left->right;
             currentNode->left = currentNode->left->left;
           }
