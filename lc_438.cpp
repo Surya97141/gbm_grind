@@ -1,35 +1,41 @@
-class Solution{
-    public:
+class Solution {
+public:
+    vector<int> findAnagrams(string s, string p) {
         vector<int> result;
-        if(p.size()>s.size()) return result;
+        
+        int n=s.size();
+        int k=p.size();
 
-        vector<int> need(26,0), window(26,0);
+        if(n<k) return result;
 
-        for(char c:t)
+        vector<int> freqP(26,0);
+        vector<int> freqW(26,0);
+
+        for(char c:p)
         {
-            need[c - 'a']++;
+            freqP[c-'a']++;
         }
+        int left=0;
 
-        int left=0, right = 0;
-
-        int windowSize = p.size();
-
-        while(right<s.size())
+        for(int right=0; right<n; right++)
         {
-            window[s[right] - 'a']--;
-            left++;
+            freqW[s[right] - 'a']++;
 
-            if(left-right > windowSize)
+            if(right-left+1>k)
             {
-                window[s[left] - 'a']--;
+                freqW[s[left] - 'a']--;
                 left++;
             }
 
-            if(right-left == windowSize && window == need)
+            if(right-left+1 == k)
             {
-                result.push_back(left);
+                if(freqW == freqP)
+                {
+                    result.push_back(left);
+                }
             }
         }
-        return result;
 
-}
+        return result;
+    }
+};
