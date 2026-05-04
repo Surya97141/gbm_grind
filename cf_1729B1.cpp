@@ -1,6 +1,6 @@
 #include<bits/stdc++.h>
 using namespace std;
-
+//#define pragma is not used because we are learning
 int main()
 {
     int t;
