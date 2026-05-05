@@ -9,7 +9,7 @@ int n,i,j;
 
 int main()
 {
-
+//this is truly a new thing learnt!!
    for( cin >> T_T ; T_T --; )
    {
     for(cin>>n,mp.clear(); n--;)cin>>i, mp[i]++;
