@@ -1,6 +1,7 @@
 #include<bits/stdc++.h>
 using namespace std;
 int n, m[500001], k, i, z;
+//array size declared
 
 int main()
 {
