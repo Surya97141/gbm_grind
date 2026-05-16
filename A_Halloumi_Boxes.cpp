@@ -5,7 +5,7 @@ using namespace std;
 #define YES cout<<"YES\n"
 #define NO cout<<"NO\n"
 
-
+//macros help
 void solve()
 {
     
