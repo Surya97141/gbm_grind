@@ -3,7 +3,7 @@ using namespace std;
 
 
 void game()
-{
+ {
     int n;
     while(cin>>n)
     {
