@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
+//.
 
- 
 int main()
 {
     vector<vector<int>> arr(5, vector<int>(5, 0));
