@@ -8,7 +8,7 @@ int main()
 
     for (char &c : s)
     {
-        c = toupper(c);
+        c = toupper(c); // main 
         break;
     }
 
