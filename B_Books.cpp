@@ -1,7 +1,7 @@
 #include<bits/stdc++.h>
 using namespace std;
 int n, t, a[100010], l, k;
-
+//10 extra was taken
 int main()
 {
     cin>>n>>t;
