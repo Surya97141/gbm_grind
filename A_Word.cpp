@@ -1,6 +1,6 @@
 #include<bits/stdc++.h>
 using namespace std;
-
+//a string can be entered
 int main()
 {
     string s;
