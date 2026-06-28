@@ -1,6 +1,7 @@
 class Solution{
     public:
         int numberOfStableArrays(int zero, int one, int limit){
+            //this is for the safety purpose
             const int MOD = 1e9+7;
 
             vector dp(zero+1, vector(one+1, vector<long long>(2,0)));
