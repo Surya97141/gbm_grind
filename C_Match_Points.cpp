@@ -1,7 +1,7 @@
 #include<bits/stdc++.h>
 using namespace std;
 int n, m[500001], k, i, z;
-//array size declared
+//array size declared, global declaration helps a lot
 
 int main()
 {
