@@ -1,6 +1,9 @@
 class Solution {
 public:
     int maxArea(vector<int>& height) {
+
+        //this is a prioblem named container with most water
+        
          int l=0;
          int r=height.size()-1;
          int t=0;
