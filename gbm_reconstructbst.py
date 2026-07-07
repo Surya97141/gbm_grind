@@ -1,4 +1,5 @@
 class BST:
+    #__init__ runs whenever you create a new object from the class
     def __init__(self, value, left=None, right=None):
         self.value = value
         self.left = left
