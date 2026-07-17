@@ -1,6 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
-//this helps in handling large inputs okkaayy!!
+//this helps in handling large inputs okkaayy!
 const int MOD = 1e9+7;
 
  
