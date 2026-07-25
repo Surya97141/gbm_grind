@@ -1,7 +1,6 @@
 #include<bits/stdc++.h>
 using namespace std;
 #define ll long long
-
 //Macros are meant to save time
 #define YES cout<<"YES\n"
 #define NO cout<<"NO\n"
