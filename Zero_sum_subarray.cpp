@@ -1,6 +1,6 @@
 #include<bits/stdc++.h>
 using namespace std;
-// zero sum subarray
+
 bool zeroSumSubarray(vector<int> nums) {
   int n,sum=0;
   n=nums.size();
