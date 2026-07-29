@@ -1,6 +1,6 @@
 #include<bits/stdc++.h>
 using namespace std;
-// this took quite a lot of effort
+ 
 
 bool isNonAttackingPlacement(int row, int col,
                             unordered_set<int>& blockedColumns,
