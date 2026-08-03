@@ -1,7 +1,6 @@
 import sys
 
 def main():
-
     ip = sys.stdin.buffer.read().split()
     idx = 0
     t = int(ip[idx]); idx+=1
