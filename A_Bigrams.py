@@ -5,7 +5,6 @@ def main():
     idx = 0
     t = int(ip[idx]); idx+=1
     results = []
-
     for _ in range(t):
         k = int(ip[idx]); idx+=1
         c = ip[idx: idx+k]
