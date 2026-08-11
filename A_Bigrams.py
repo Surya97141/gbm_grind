@@ -1,5 +1,4 @@
 import sys
-
 def main():
     ip = sys.stdin.buffer.read().split()
     idx = 0
