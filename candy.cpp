@@ -7,6 +7,7 @@ public:
         vector<int> reward(n, 1);
         for (int i = 0; i < n - 1; i++)
         {
+            
             if (ratings[i] < ratings[i + 1])
             {
                 reward[i + 1] = max(reward[i + 1], reward[i] + 1);
