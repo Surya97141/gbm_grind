@@ -14,7 +14,6 @@ def main():
 
         if max_count >= 3 or num_g >=2:
             result.append("YES")
-
         else:
             result.append("NO") 
 
