@@ -1,8 +1,8 @@
 /**
- *    author :  remant
- *    created:  30_07_2026
- *    compile:  g++ -std=c++17 -O2 -Wall -Wextra -Wshadow -DLOCAL a.cpp -o a
- *    (debug)   add -fsanitize=address,undefined -D_GLIBCXX_DEBUG
+ *  author :  remant
+ *  created:  30_07_2026
+ *  compile:  g++ -std=c++17 -O2 -Wall -Wextra -Wshadow -DLOCAL a.cpp -o a
+ *  (debug)   add -fsanitize=address,undefined -D_GLIBCXX_DEBUG
  */
 #include <bits/stdc++.h>
 using namespace std;
