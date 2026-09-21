@@ -22,14 +22,9 @@ void solve(int t){
         }
      }
      cout<<rs<<'\n';
-
-
-
-
     }
 
-
-
+    
 int main(){
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
