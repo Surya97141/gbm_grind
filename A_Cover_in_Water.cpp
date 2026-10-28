@@ -2,7 +2,6 @@
 using namespace std;
 #define nl cout<<"\n"  
 #define ll long long 
- 
 string s;
 int main()
 {
