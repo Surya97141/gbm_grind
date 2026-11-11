@@ -9,6 +9,7 @@ class Solution{
             dp[0][0][0] = dp[0][0][1] = 1;
 
             for(int z=0; z<=zero; z++){
+                
                 for(int o=0; o<=one; o++){
                     if(z>0){
                         dp[z][o][0] = dp[z-1][o][1] % MOD;
