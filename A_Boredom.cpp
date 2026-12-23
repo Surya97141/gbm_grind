@@ -17,7 +17,7 @@ int main(){
         int x;
         cin>>x;
         cnt[x]++; //the moment we take the input of n .. what we 
-        // are going to do is that we are going to deal with increasing the count of that 
+        // increasing the count of that 
         //value... this happens to be the 
         mx = max(mx,x);
     }
