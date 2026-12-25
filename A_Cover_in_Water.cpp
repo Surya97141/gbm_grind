@@ -1,7 +1,8 @@
 #include<bits/stdc++.h>
 using namespace std;
+
 #define nl cout<<"\n"  
-#define ll long long 
+using ll=long long
 string s;
 int main()
 {
